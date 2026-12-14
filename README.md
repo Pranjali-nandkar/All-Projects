@@ -54,7 +54,8 @@ Welcome to **All-Projects** — a centralized, recruiter-friendly portfolio orga
 All-Projects/
 ├── AI-GenAI-RAG/
 │   ├── agrovision-agriculture/
-│   └── generating-mail/
+│   ├── generating-mail/
+│   └── multi-pdf-rag-chatbot/
 ├── Machine-Learning/
 │   └── Trader-Performance-vs-Market-Sentiment/
 ├── Data-Analytics/
@@ -84,6 +85,7 @@ All-Projects/
 |---|---|---|---|
 | **[AgroVision AI](AI-GenAI-RAG/agrovision-agriculture/README.md)** | Agricultural decision-support system combining crop recommendation (Random Forest), leaf disease classification (YOLOv8 Nano), soil PDF OCR, weather lookup, and Hybrid RAG (ChromaDB + BM25 + Neo4j + Cross-Encoder reranking + grounded LLM advisory). | Python, Flask, YOLOv8, scikit-learn, ChromaDB, Neo4j, EasyOCR | [GitHub](https://github.com/Pranjali-nandkar/agrovision-agriculture) |
 | **[Smart Email Generator](AI-GenAI-RAG/generating-mail/README.md)** | Web app generating structured, ready-to-send emails with subject lines based on selected tone, purpose, and custom context via OpenRouter API. | Node.js, Express, HTML/CSS/JS, OpenRouter API | [GitHub](https://github.com/Pranjali-nandkar/generating-mail) |
+| **[Multi-PDF RAG Chatbot](AI-GenAI-RAG/multi-pdf-rag-chatbot/README.md)** | Conversational multi-PDF Q&A application using Gemini embeddings, FAISS vector search, Groq LLM inference, LangChain, and Streamlit with conversation memory. | Python, Streamlit, LangChain, FAISS, Gemini, Groq | [Folder](AI-GenAI-RAG/multi-pdf-rag-chatbot) |
 
 ---
 
