@@ -1,0 +1,55 @@
+================================================================================
+EXTRACTION QUALITY CHECK & REPORT
+G-Square Solutions Pvt Ltd — AI Intern Assignment
+================================================================================
+
+PART A: PER-ARTICLE QUALITY CHECK
+--------------------------------------------------------------------------------
+
+1. Article 1 — RBI MPC Hikes Repo Rate by 50 bps to 6.00%
+- What the LLM got right:
+  * Correctly identified key entities: Reserve Bank of India (RBI), Monetary Policy Committee (MPC), and Governor Sanjay Malhotra.
+  * Captured exact numerical details: 50 bps hike to 6.00%, 5-1 vote, CPI revised to 5.3%, GDP revised to 7.5%, and next MPC dates (Feb 3-5, 2027).
+  * Accurately split market impact across losers (rate-sensitive housing/auto/retail borrowers), winners (corporate bond FPI flows via Single Access Route), and mixed effects (commercial banks facing FD competition vs. new bond/Account Aggregator tools).
+- What was missing or incorrect:
+  * Did not explicitly mention specific inflation drivers (cereals, pulses, El Nino crop risks) or SDF/MSF rates (5.75% / 6.25%) in the sentiment justification, though the core policy signal was preserved.
+- Did confidence score match my reading?
+  * Yes. Score 5/5 matches the source text, which contains unambiguous central-bank figures and explicit policy directives.
+- Hallucinations:
+  * None observed. All numbers, dates, and policy mechanisms trace directly to Article 1.
+
+2. Article 2 — HDFC Bank and Axis Bank Accelerate In-House Tech Push
+- What the LLM got right:
+  * Extracted all three named corporate/brokerage entities (HDFC Bank, Axis Bank, IIFL Capital) with zero false entities.
+  * Clearly separated opposing sector impacts: headwinds (-) for Tier-1/Tier-2 Indian IT services exporters versus long-term margin and IP benefits (+) for HDFC Bank and Axis Bank.
+  * Preserved exact corporate metrics (60-70% in-house apps, ~Rs 1,000 crore estimated AI savings, ~3.8% NIM, 16-18% RoE, 25% H2 MSME growth).
+- What was missing or incorrect:
+  * Because the prompt restricts sentiment to a single label ("Bullish | Bearish | Neutral"), the output chose "Neutral" for the overall market. While defensible across banking + IT combined, an IT-sector analyst would classify this story as decisively "Bearish" for IT services.
+  * "BFSI" and "Tier-1/Tier-2 IT exporters" are broad categories rather than named company tickers (reflecting the article itself, which did not name individual IT vendors).
+- Did confidence score match my reading?
+  * Yes. Score 4/5 is well calibrated: bank targets are concrete, whereas the IT outsourcing impact is an analyst projection rather than confirmed contract losses.
+- Hallucinations:
+  * None observed.
+
+3. Article 3 — Government Expected to Defer 0.4% UPI MDR Rollout to April 2027
+- What the LLM got right:
+  * Correctly classified the near-term fintech sentiment as "Bearish" due to delayed MDR monetization combined with six quarters of unpaid government UPI incentives.
+  * Accurately captured nuanced pricing tiers (0.4% above Rs 2,000, Rs 300 cap at Rs 75,000+, 0.02% for mutual funds/broking, flat Rs 5 for utilities/fuel/insurance, Rs 1 lakh/month small-merchant exemption).
+  * Produced sharp, portfolio-relevant action items (take-rate/EBITDA revisions, incentive backlog monitoring, merchant-mix analysis).
+- What was missing or incorrect:
+  * Entity extraction missed "Payments Council of India (PCI)" because the prompt schema only defines "companies", "people", and "regulators"—an industry association falls outside all three buckets.
+  * The label "Government of India (Policy/Regulatory Authorities)" slightly expands on the word "Government" in the text (accurately inferred from UPI/Rs/state elections, though not spelled out verbatim).
+- Did confidence score match my reading?
+  * Yes. Score 4/5 accurately reflects concrete pricing rules tempered by the fact that the April 1, 2027 deferral is reported as "expected" rather than formally notified.
+- Hallucinations:
+  * None observed in figures or market impacts.
+
+
+PART B: SUMMARY QUALITY REPORT
+--------------------------------------------------------------------------------
+
+Across all three financial news articles, the structured prompt produced schema-compliant JSON outputs with zero fabricated numbers, dates, or stock tickers. Grounding rules and the 1-shot example effectively constrained output format, keeping sentiment justifications concise and ensuring every market-impact direction (+, -, +/-) tied back to an explicit mechanism in the text. Confidence calibration was also consistent, separating official policy releases (5/5) from forward-looking analyst commentary or unnotified policy expectations (4/5).
+
+Article 1 (RBI MPC) yielded the most reliable extraction because central-bank announcements contain explicit, authoritative entities and unambiguous causal links. Article 3 (UPI MDR deferral) was the least reliable on entity completeness: the rigid three-bucket entity schema ("companies", "people", "regulators") caused the model to drop the Payments Council of India (PCI), an important industry association, and generalize "Government" into a formal regulatory label. Meanwhile, Article 2 exposed a conceptual limitation of single-label article sentiment when two sectors experience opposite effects (positive for banks, negative for IT vendors).
+
+To improve both the prompt and the production pipeline, three refinements are recommended. First, add an "industry_bodies_and_indices" bucket under key_entities so associations like PCI or benchmarks like Nifty 50 are captured cleanly. Second, allow an optional "Mixed / Sector-Divergent" sentiment label—or move sentiment to the sector/entity level—so cross-sector stories do not get flattened into "Neutral." Third, pair the prompt with strict JSON Schema / Pydantic validation in Python (implemented in Code_or_scripts/extract_intelligence.py) and route any extraction with confidence <= 3 to human analyst review.

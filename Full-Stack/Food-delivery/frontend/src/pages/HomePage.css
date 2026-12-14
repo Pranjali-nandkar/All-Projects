@@ -1,0 +1,33 @@
+.homepage-container {
+  font-family: Arial, sans-serif;
+  padding: 30px 40px;
+}
+
+.menu-title {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.menu-title h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.menu-title h3 {
+  font-size: 24px;
+  font-weight: normal;
+  margin: 10px 0 30px;
+}
+
+.favorites-title {
+  font-size: 28px;
+  margin: 40px 0 20px;
+  text-align: left;
+}
+
+.restaurant-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}

@@ -1,0 +1,37 @@
+=== ARTICLE 1 ===
+Headline: IDFC First Bank Board Approves Rs 7,500 Crore Preferential Issue Backed by ADIA, CPPIB, and Warburg Pincus
+Date: December 5, 2026
+Source: Economic Times / Business Standard (Compiled Summary)
+
+Article Text:
+IDFC First Bank has received board approval to raise up to Rs 7,500 crore through a preferential allotment of equity shares and convertible warrants to five major global and domestic institutional investors. The issue price has been fixed at Rs 84.09 per security, comprising a face value of Rs 10 and a premium of Rs 74.09.
+
+Under the approved structure, the private sector lender will raise up to Rs 3,600 crore by issuing approximately 42.81 crore equity shares, and up to Rs 3,900 crore via approximately 46.37 crore warrants, each convertible into one equity share within 18 months. IDFC First Bank will receive roughly 61 percent of the total capital—around Rs 4,575 crore—upfront, covering 100 percent of the equity issue and 25 percent of the warrant subscription, with the balance due upon warrant conversion.
+
+The Abu Dhabi Investment Authority (ADIA), investing through its subsidiary Platinum Invictus B 2025 RSC Limited, is the largest investor with a commitment of Rs 3,160 crore. Other participating investors include the Canada Pension Plan Investment Board (CPPIB) at Rs 1,810 crore, Warburg Pincus affiliate Currant Sea Investments B.V. at Rs 1,030 crore, Life Insurance Corporation of India (LIC) at Rs 1,000 crore, and SBI Pension Funds at Rs 500 crore.
+
+The capital infusion is projected to lift IDFC First Bank's Capital Adequacy Ratio (CAR) to 16.68 percent on a pro forma basis, up from 14.67 percent, strengthening its balance sheet to support ongoing loan growth. The bank has scheduled an Extraordinary General Meeting (EGM) for December 26, 2026, to seek shareholder approval alongside requisite regulatory clearances.
+
+=== ARTICLE 2 ===
+Headline: HDFC Bank to Move 60-70% of Key Applications In-House as RBI Retains D-SIB Buffer
+Date: November 27, 2026
+Source: Economic Times / NDTV Profit / RBI Disclosure (Compiled Summary)
+
+Article Text:
+HDFC Bank has outlined a strategic technology shift to develop and maintain 60 to 70 percent of its critical applications in-house, aiming to reduce dependence on external IT vendors and strengthen cybersecurity controls. The insourcing push targets core digital banking, mobile banking, net banking, and customer-facing payment platforms including PayZapp and MyCards.
+
+Industry analysts note that the move reflects a wider trend among large private sector lenders seeking tighter ownership of core intellectual property and faster resilience against third-party technology disruptions. In parallel, HDFC Bank's board reinforced leadership continuity by approving the re-appointment of V. Srinivasa Rangan as Whole-time (Executive) Director for a one-year term effective November 23, 2026.
+
+Separately, the Reserve Bank of India (RBI) retained HDFC Bank in Bucket 2 of its Domestic Systemically Important Banks (D-SIB) framework alongside ICICI Bank in Bucket 1 and State Bank of India (SBI) in Bucket 4. Under the RBI's systemic risk rules, HDFC Bank must maintain an additional Common Equity Tier 1 (CET1) capital surcharge of 0.40 percent of risk-weighted assets above standard capital conservation requirements, compared with 0.20 percent for ICICI Bank and 0.80 percent for SBI. While higher in-house engineering investments may raise near-term operating and talent expenses, analysts view the combination of stronger tech control and unchanged D-SIB capital requirements as supportive of long-term operational stability.
+
+=== ARTICLE 3 ===
+Headline: ICICI Bank Hikes Credit Card Fees and Rolls Back Movie and Insurance Perks Amid Margin Focus
+Date: December 2, 2026
+Source: Business Standard / Economic Times (Compiled Summary)
+
+Article Text:
+ICICI Bank has announced a sweeping revision of credit card fees and complimentary cardholder benefits taking effect across late November and December 2026. Effective November 25, 2026, the bank increased Dynamic Currency Conversion (DCC) fees on select business, corporate, and purchase credit cards from 1 percent to 3.50 percent for INR transactions processed at overseas locations or through foreign-registered merchants.
+
+Starting December 11, 2026, retail credit card replacement fees will rise from Rs 200 plus GST to Rs 300 plus GST, accompanied by a new Rs 300 plus GST replacement fee for Priority Pass cards on eligible tiers. Furthermore, effective December 15, 2026, ICICI Bank will discontinue complimentary INOX movie ticket discounts across popular personal and co-branded cards—including Coral, Rubyx, Expressions, MakeMyTrip, HPCL Super Saver, Emirates Rubyx, and CSK variants—while also sunsetting complimentary air accident, personal accident, and cancellation insurance covers on select premium tiers such as Emeralde and Times Black.
+
+Meanwhile, peer private lender Axis Bank flagged a sharp rise in market rates for non-retail term deposits in early December 2026, underscoring sector-wide funding cost pressures. Banking analysts note that while ICICI Bank's fee hikes and benefit rollbacks help protect unit economics and non-interest fee income in a competitive deposit environment, the withdrawal of popular lifestyle perks risks customer dissatisfaction and slower discretionary card spend growth.

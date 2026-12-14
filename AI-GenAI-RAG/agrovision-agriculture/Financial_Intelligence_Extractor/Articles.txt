@@ -1,0 +1,45 @@
+================================================================================
+FINANCIAL NEWS ARTICLES CORPUS (Nov 27 – Dec 4, 2026)
+Collected for G-Square Solutions Pvt Ltd — AI Intern Assignment
+================================================================================
+
+--------------------------------------------------------------------------------
+ARTICLE 1: RBI Monetary Policy Announcement (December 4, 2026)
+Source Summary: Reserve Bank of India (RBI) 64th MPC Outcome / The Hindu / Economic Times
+Date: December 4, 2026
+--------------------------------------------------------------------------------
+Headline: RBI MPC Hikes Repo Rate by 50 bps to 6.00%, Retains 'Calibrated Tightening' Stance
+
+The Reserve Bank of India's Monetary Policy Committee (MPC), chaired by Governor Sanjay Malhotra at its 64th meeting from December 2 to December 4, 2026, voted by a 5-1 majority to raise the policy repo rate by 50 basis points (bps) from 5.50% to 6.00%. One dissenting member favored a smaller 25 bps increase. Concurrently, the Standing Deposit Facility (SDF) rate was adjusted to 5.75%, while the Marginal Standing Facility (MSF) rate and Bank Rate moved up to 6.25%. The MPC retained its policy stance of "calibrated tightening."
+
+The central bank revised its FY2026-27 Consumer Price Index (CPI) inflation projection upward to 5.3% from 5.2%, noting that headline inflation hit 6.09% in October—breaching the RBI's 6% upper tolerance ceiling—driven by food price spikes in cereals and pulses, volatile commodity prices, geopolitical tensions, and El Nino-related crop risks. Governor Malhotra cautioned that "the quantum and duration of the tightening cycle is unknown at this juncture and will depend on incoming data."
+
+Despite tighter monetary conditions, the RBI raised its FY27 real GDP growth forecast to 7.5% from 7.1%, supported by strong Q2 FY27 real GDP growth of 7.9%, private consumption, fixed investment, and rebounding merchandise exports. For borrowers, floating-rate retail loans linked to external benchmarks (housing, auto, and personal loans) will become costlier via higher EMIs, while commercial banks are expected to raise fixed deposit (FD) rates to attract liquidity.
+
+Alongside rate action, the RBI announced regulatory measures: introducing a unified Single Access Route for Foreign Portfolio Investors (FPIs) in corporate debt (removing the 15% cap and issue-wise limits), expanding the Account Aggregator framework to joint deposits and legal entities, and proposing general-purpose bond issuance by banks. The next MPC meeting is scheduled for February 3–5, 2027.
+
+--------------------------------------------------------------------------------
+ARTICLE 2: Indian Banking Tech & AI Insourcing Shift (November 27–30, 2026)
+Source Summary: NDTV Profit / Business Standard / TradingView (Analyst Day Reports)
+Date: November 30, 2026
+--------------------------------------------------------------------------------
+Headline: HDFC Bank and Axis Bank Accelerate In-House Tech Push, Signaling Headwinds for IT Vendors
+
+Two of India's largest private sector lenders, HDFC Bank and Axis Bank, have signaled a structural shift toward building core software and artificial intelligence capabilities internally rather than relying heavily on external IT outsourcing vendors.
+
+On November 27, 2026, HDFC Bank announced an objective to develop and maintain 60–70% of its key banking applications in-house, aiming for tighter control over core technology architecture, proprietary data, and intellectual property. Days later, during its Analyst and Institutional Investor Day on November 30, 2026, Axis Bank articulated a matching technology philosophy: "Own the IP, partner for speed." Brokerage firm IIFL Capital estimated that Axis Bank's internal AI and technology optimization initiatives could deliver roughly Rs 1,000 crore in cost savings. Axis Bank also reaffirmed medium-term targets of ~3.8% Net Interest Margin (NIM), 16–18% Return on Equity (RoE), and a 25% growth target for its MSME loan book in the second half of the fiscal year.
+
+Market analysts noted that rapid advances in generative AI and coding automation have lowered the barrier for large Banking, Financial Services, and Insurance (BFSI) enterprises to build software internally. Because BFSI is the largest revenue vertical for India's Tier-1 and Tier-2 IT exporters, analysts flagged that bank insourcing could shift outsourcing demand away from large core-application development deals toward narrower, specialized partnerships or lower-margin maintenance work, creating medium-term valuation and growth headwinds for Indian IT services stocks in 2027. For banks, while internal tech builds require higher upfront capital expenditure, investors view the move favorably for long-term operational autonomy and margin efficiency.
+
+--------------------------------------------------------------------------------
+ARTICLE 3: Fintech Regulation & UPI MDR Deferral (December 2026)
+Source Summary: Outlook Money / Business Today / Elets BFSI / PIB
+Date: December 2026
+--------------------------------------------------------------------------------
+Headline: Government Expected to Defer 0.4% UPI MDR Rollout to April 2027 Amid Fintech Revenue Squeeze
+
+The proposed rollout of a Merchant Discount Rate (MDR) framework for India's Unified Payments Interface (UPI) is reportedly set to be deferred to April 1, 2027, pushing back earlier expectations for a late-2026 implementation. Officials and industry observers indicated that aligning the launch with the start of the new fiscal year will allow banks, payment aggregators, and merchants an orderly operational transition ahead of upcoming state assembly elections in Uttar Pradesh and Punjab.
+
+Under the proposed framework, bank-account-funded Person-to-Merchant (P2M) UPI transactions above Rs 2,000 will attract a 0.4% MDR, capped at Rs 300 for high-value transactions of Rs 75,000 and above. Special categories carry differentiated pricing—including a flat Rs 5 fee for utilities, telecom, fuel, and insurance, and a 0.02% fee for capital-market payments such as mutual funds and stockbroking. Person-to-Person (P2P) transfers, small-ticket P2M payments up to Rs 2,000, and small merchants with monthly UPI QR inflows up to Rs 1 lakh will remain completely exempt, ensuring zero direct charges for retail consumers.
+
+While UPI volumes have crossed 24 billion transactions per month, the delay compounds near-term monetization pressure on fintech payment service providers and acquirers. The Payments Council of India (PCI) recently flagged that fintech firms have been awaiting government UPI incentive disbursements for six consecutive quarters under the zero-MDR regime. Until the April 2027 MDR regime takes effect, payment aggregators and digital payment startups face continued margin compression on UPI processing, even as regulatory certainty on the eventual fee structure offers medium-term relief.

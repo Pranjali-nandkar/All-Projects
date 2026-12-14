@@ -1,0 +1,44 @@
+FINANCIAL INTELLIGENCE EXTRACTOR — QUALITY REPORT
+=================================================
+
+PART A: PER-ARTICLE QUALITY CHECK
+---------------------------------
+
+1. Article 1: IDFC First Bank Board Approves Rs 7,500 Crore Preferential Issue
+- What the LLM got right:
+  Accurately captured all five institutional investors and their investment vehicles (ADIA / Platinum Invictus B 2025 RSC Limited, CPPIB, Warburg Pincus / Currant Sea Investments B.V., LIC, SBI Pension Funds), exact issue size (Rs 7,500 crore), pricing (Rs 84.09), pro forma CAR jump (14.67% to 16.68%), and the Dec 26, 2026 EGM catalyst. Sentiment ("Bullish") appropriately noted both balance-sheet strength and equity/warrant dilution.
+- What was missing or incorrect:
+  The exact split of investor commitments (e.g., ADIA Rs 3,160 cr, CPPIB Rs 1,810 cr) was left out of the short justification, though it is not required by the schema. Also, CPPIB's full legal entity name ("CPP Investment Board Private Holdings") was not in the article summary, so omitting it was appropriate.
+- Did confidence score match my reading?
+  Yes (5/5). The article contains concrete deal terms, pricing, investor names, pro forma capital ratios, and a dated shareholder vote, making high certainty justified.
+- Hallucinations:
+  None detected. Every figure, date, and entity name traces directly to the source text.
+
+2. Article 2: HDFC Bank to Move 60-70% of Key Applications In-House as RBI Retains D-SIB Buffer
+- What the LLM got right:
+  Correctly separated companies (HDFC Bank, ICICI Bank, SBI), executive leadership (V. Srinivasa Rangan), and the regulator (RBI). Captured the strategic trade-off between long-term cybersecurity/IP control and near-term opex/talent cost, and rightly highlighted negative spillover ("-") for third-party IT/banking tech vendors.
+- What was missing or incorrect:
+  In the initial draft output, one market_impact direction field was emitted as "Neutral" instead of the schema-specified "+/-" symbol (caught and corrected during schema validation). Product names ("PayZapp", "MyCards") were omitted from key_entities, which is acceptable since the schema asks for companies, people, and regulators rather than products.
+- Did confidence score match my reading?
+  Yes (4/5). Capital surcharge figures (0.40%, 0.20%, 0.80%) and the 60-70% target are concrete, while financial cost/capex impacts of insourcing are unquantified.
+- Hallucinations:
+  None detected. All percentages, effective dates, and D-SIB bucket assignments match the article text.
+
+3. Article 3: ICICI Bank Hikes Credit Card Fees and Rolls Back Movie and Insurance Perks
+- What the LLM got right:
+  Correctly avoided a naive "Bearish" label driven by consumer-unfriendly headlines ("fee hikes", "cuts perks"). Instead, it rated equity sentiment as "Neutral" with a balanced justification contrasting card unit-economics protection against customer attrition risk. Correctly flagged Axis Bank's warning on rising non-retail term deposit rates as a sector-wide margin headwind.
+- What was missing or incorrect:
+  In key_entities.companies, co-brand/partner references like "CSK" (Chennai Super Kings) and "Priority Pass" were not listed alongside INOX, MakeMyTrip, HPCL, and Emirates. Additionally, "Times Black" and "Emeralde" are card tiers rather than companies and were rightly excluded, though a brief entity-normalization rule in the prompt would make partner extraction more consistent.
+- Did confidence score match my reading?
+  Yes (4/5). Effective dates (Nov 25, Dec 11, Dec 15) and exact fee changes (1% to 3.50% DCC; Rs 300 + GST replacement) are explicit, while future customer churn and spend elasticity cannot be known from the article alone.
+- Hallucinations:
+  None detected.
+
+
+PART B: OVERALL QUALITY SUMMARY (3 PARAGRAPHS)
+----------------------------------------------
+Across all three Indian banking articles, the Gemini extraction pipeline demonstrated strong adherence to factual grounding and structured JSON formatting. Entity extraction cleanly separated regulators (RBI) and individuals (V. Srinivasa Rangan) from corporate institutions, and zero fabricated metrics or outside ticker hallucinations appeared in the outputs. Most notably, the prompt's instruction to evaluate sentiment "from an equity/investor perspective" prevented a common financial-NLP failure mode on Article 3, where consumer-negative news (cutting movie perks and raising card fees) was accurately analyzed as margin-protective yet potentially churn-inducing for the bank's stock.
+
+Article 1 was the most reliable extraction (confidence 5/5) because corporate capital-raising disclosures naturally contain unambiguous numbers, named counterparties, and clear balance-sheet effects. Article 2 and Article 3 were slightly less deterministic (confidence 4/5): Article 2 combined two distinct themes (internal tech strategy and RBI D-SIB retention), while Article 3 required weighing competing second-order effects (higher fee revenue vs. discretionary spend slowdown). During validation, the one schema defect observed—emitting the word "Neutral" instead of "+/-" in a market_impact direction field—highlighted that even with few-shot prompting, deterministic post-processing checks are essential.
+
+To improve both the prompt and workflow going forward, three refinements stand out. First, enforcing strict enum constraints (e.g., via JSON Schema / Pydantic response_schema in the Gemini API) eliminates direction-label drift like "Neutral" vs. "+/-". Second, adding a concise rule clarifying how to treat co-brand partners and subsidiaries (e.g., whether SPVs like Platinum Invictus should be grouped under parent ADIA) would tighten entity consistency for downstream portfolio dashboards. Third, pairing the extractor with a stock-ticker lookup table (mapping "HDFC Bank" -> "HDFCBANK.NS", etc.) in post-processing rather than relying on the LLM avoids ticker hallucinations while keeping outputs directly usable by analysts.

@@ -1,0 +1,34 @@
+TECHNICAL SUMMARY & REFLECTION
+Financial Intelligence Extractor — G-Square Solutions Pvt Ltd
+================================================================================
+
+1. Approach & LLM Selection
+I executed the extraction workflow using Gemini (interactive analysis mode, matching the assignment's allowed chat-interface option) and built a companion Python automation pipeline (Code_or_scripts/extract_intelligence.py) targeting Google's Gemini API (gemini-2.5-flash via the google-genai SDK). Gemini 2.5 Flash was chosen for its low latency, generous free-tier availability, and strong adherence to JSON schemas. Using an offline Python validator (--validate-only), all extracted outputs were verified against the target schema and aggregated deterministically into Summary_table.csv.
+
+2. Prompt Design: What Worked vs. What Didn't
+Three prompt techniques worked especially well within the 363-word budget:
+- Explicit JSON schema + "Return ONLY valid JSON": eliminated conversational filler and simplified downstream CSV parsing.
+- 1-shot example (ICICI Bank earnings snippet): anchored field granularity, concise 1-sentence reasons, and 1-5 confidence calibration.
+- Strict grounding instruction ("Do NOT invent figures, dates, entities, or stock tickers"): prevented hallucinated NSE/BSE tickers when articles discussed sectors broadly.
+
+Two limitations emerged during testing:
+- Single article-level sentiment ("Bullish | Bearish | Neutral") forced divergent multi-sector news (e.g., bank tech insourcing helping banks while hurting IT vendors) into a generic "Neutral" bucket.
+- Three narrow entity lists (companies, people, regulators) omitted industry bodies such as the Payments Council of India (PCI).
+
+3. Key Lessons About Generative AI
+First, few-shot structural anchoring matters more than lengthy prose rules: a single realistic JSON example stabilized output tone and length far better than extra bullet instructions. Second, LLMs are strongest at extracting explicit causal chains ("50 bps hike -> higher EBLR EMIs") and weakest when forced into rigid taxonomies that flatten real-world financial nuance—meaning schema design directly governs analytical fidelity.
+
+4. Scaling to 1,000s of Articles
+To scale this prototype for institutional production across thousands of daily news items:
+- Ingestion & Deduplication: Normalize wire feeds and cluster near-duplicate articles via embeddings/MinHash before LLM calls to cut token costs.
+- Async Batching & Structured Outputs: Use asynchronous worker queues with rate-limit backoff and native JSON-schema enforcement (e.g., Gemini response_schema / Pydantic) to eliminate parse retries.
+- Entity Resolution & Guardrails: Map extracted entity names to canonical ISIN/NSE/BSE identifiers, log token/latency telemetry, and route records with confidence_score <= 3 or schema violations to human-in-the-loop review.
+
+5. Code & Script Overview
+Code_or_scripts/extract_intelligence.py automates the full pipeline:
+  template = load_prompt_template()       # Enforces <500-word prompt rule
+  articles = parse_articles()             # Splits Articles.txt into records
+  # extract_with_retries() calls Gemini with exponential backoff, strips ```json
+  # fences, and runs validate_extraction() (checking sentiment enum, 1-3 action
+  # items, and 1-5 integer confidence) before generate_summary_csv() writes CSV.
+Running `python Code_or_scripts/extract_intelligence.py --validate-only` validates Article_outputs.json and regenerates Summary_table.csv offline; adding GOOGLE_API_KEY in .env enables live batch API extraction.

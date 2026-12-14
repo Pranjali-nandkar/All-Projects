@@ -1,0 +1,130 @@
+[
+  {
+    "article_id": 1,
+    "headline": "IDFC First Bank Board Approves Rs 7,500 Crore Preferential Issue Backed by ADIA, CPPIB, and Warburg Pincus",
+    "key_entities": {
+      "companies": [
+        "IDFC First Bank",
+        "Abu Dhabi Investment Authority (ADIA)",
+        "Platinum Invictus B 2025 RSC Limited",
+        "Canada Pension Plan Investment Board (CPPIB)",
+        "Warburg Pincus",
+        "Currant Sea Investments B.V.",
+        "Life Insurance Corporation of India (LIC)",
+        "SBI Pension Funds"
+      ],
+      "people": [],
+      "regulators": []
+    },
+    "sentiment": {
+      "label": "Bullish",
+      "justification": "Securing Rs 7,500 crore at Rs 84.09 per security from marquee global and domestic institutions strengthens IDFC First Bank's Capital Adequacy Ratio from 14.67% to 16.68% pro forma to fund future loan growth."
+    },
+    "market_impact": [
+      {
+        "target": "IDFC First Bank",
+        "direction": "+",
+        "reason": "Strong institutional validation and ~Rs 4,575 crore upfront capital inflow meaningfully improve balance-sheet buffers, though equity/warrant issuance introduces some dilution."
+      },
+      {
+        "target": "Indian Mid-Size Private Banking Sector",
+        "direction": "+",
+        "reason": "Large sovereign and pension fund commitments signal continued foreign and domestic institutional appetite for Indian private bank growth."
+      }
+    ],
+    "action_items": [
+      "Track shareholder voting outcomes at the December 26, 2026 EGM and subsequent regulatory approvals.",
+      "Model near-term EPS dilution from the 42.81 crore equity shares and 46.37 crore warrants against projected loan-book expansion.",
+      "Monitor post-infusion credit growth and return on equity (RoE) trajectory over the 18-month warrant conversion window."
+    ],
+    "confidence_score": 5,
+    "confidence_rationale": "The article provides exact capital amounts, investor commitments, issue price, upfront inflow percentage, pro forma CAR impact, and EGM timeline."
+  },
+  {
+    "article_id": 2,
+    "headline": "HDFC Bank to Move 60-70% of Key Applications In-House as RBI Retains D-SIB Buffer",
+    "key_entities": {
+      "companies": [
+        "HDFC Bank",
+        "ICICI Bank",
+        "State Bank of India (SBI)"
+      ],
+      "people": [
+        "V. Srinivasa Rangan"
+      ],
+      "regulators": [
+        "Reserve Bank of India (RBI)"
+      ]
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "justification": "While bringing 60-70% of critical apps in-house and retaining top executive continuity support long-term operational resilience, near-term engineering expenses and an unchanged 0.40% D-SIB CET1 surcharge offer no immediate earnings catalyst."
+    },
+    "market_impact": [
+      {
+        "target": "HDFC Bank",
+        "direction": "+/-",
+        "reason": "Stronger cybersecurity and IP control improve long-term stability, balanced by higher near-term internal IT and talent costs."
+      },
+      {
+        "target": "IT Services / Banking Tech Vendors",
+        "direction": "-",
+        "reason": "Large private banks shifting 60-70% of core application development in-house reduces third-party outsourcing demand."
+      },
+      {
+        "target": "Indian Large-Cap Banking Sector (SBI, ICICI Bank)",
+        "direction": "+/-",
+        "reason": "Unchanged D-SIB capital surcharge buckets (0.80% for SBI, 0.40% for HDFC Bank, 0.20% for ICICI Bank) mean no new regulatory capital shock."
+      }
+    ],
+    "action_items": [
+      "Watch HDFC Bank's operating expense (opex) and cost-to-income ratio in upcoming quarters for signs of in-house tech hiring costs.",
+      "Assess revenue exposure among Indian IT vendors providing application maintenance to major private banks."
+    ],
+    "confidence_score": 4,
+    "confidence_rationale": "Strategic targets, executive re-appointment dates, and exact RBI D-SIB CET1 buffers are clearly stated, though exact tech capex figures are not disclosed."
+  },
+  {
+    "article_id": 3,
+    "headline": "ICICI Bank Hikes Credit Card Fees and Rolls Back Movie and Insurance Perks Amid Margin Focus",
+    "key_entities": {
+      "companies": [
+        "ICICI Bank",
+        "INOX",
+        "MakeMyTrip",
+        "HPCL",
+        "Emirates",
+        "Axis Bank"
+      ],
+      "people": [],
+      "regulators": []
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "justification": "Raising DCC fees to 3.50%, increasing replacement charges to Rs 300 plus GST, and cutting complimentary perks protect card unit economics amid rising deposit costs, but risk slower card spend and customer attrition."
+    },
+    "market_impact": [
+      {
+        "target": "ICICI Bank",
+        "direction": "+/-",
+        "reason": "Higher fee income and lower perk expenses support profitability, offset by potential retail cardholder dissatisfaction."
+      },
+      {
+        "target": "Indian Private Banking Sector (including Axis Bank)",
+        "direction": "-",
+        "reason": "Axis Bank flagging sharp increases in non-retail term deposit rates highlights sector-wide funding cost pressures on margins."
+      },
+      {
+        "target": "Co-Branded & Entertainment Partners (INOX, MakeMyTrip)",
+        "direction": "-",
+        "reason": "Removal of bundled movie discounts and co-branded card perks may slightly dampen card-driven discretionary spending."
+      }
+    ],
+    "action_items": [
+      "Monitor ICICI Bank's monthly RBI credit card spend and net card addition data after December 15, 2026 to gauge customer churn.",
+      "Track net interest margins (NIMs) and wholesale/non-retail deposit cost trends across ICICI Bank and Axis Bank."
+    ],
+    "confidence_score": 4,
+    "confidence_rationale": "Fee changes, affected card variants, and effective dates are explicit, while the net revenue vs. churn impact remains forward-looking."
+  }
+]

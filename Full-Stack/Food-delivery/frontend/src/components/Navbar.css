@@ -1,0 +1,41 @@
+.navbar {
+    background-color: #3498db; /* Blue background */
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+  
+  .navbar-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .navbar-links {
+    margin-left: auto;
+    display: flex;
+    gap: 12px;
+  }
+  
+  .nav-button {
+    background-color: white;
+    color: #3498db;
+    border: 2px solid #3498db;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+  }
+  
+  .nav-button:hover {
+    background-color: #2980b9;
+    color: white;
+    border-color: #2980b9;
+  }
+  

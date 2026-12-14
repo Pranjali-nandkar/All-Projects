@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+!env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite
+*.sqlite3-journal
+
+# Node.js / Frontend Builds
+node_modules/
+dist/
+build/
+.next/
+out/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private Repositories (kept local only; never published publicly)
+Full-Stack/appforevents/
+Full-Stack/internship/
+Full-Stack/my-website/
+PowerBI/data-analytics-portfolio_powerbi/
+

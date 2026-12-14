@@ -1,0 +1,45 @@
+TECHNICAL REFLECTION & SUMMARY (1 PAGE)
+=======================================
+
+1. Approach: Which LLM & Why
+---------------------------
+I built the Financial Intelligence Extractor around Google Gemini (gemini-2.5-flash) via the official `google-genai` Python SDK (with Google AI Studio / Makersuite free-tier compatibility). Gemini 2.5 Flash is well-suited for financial news extraction because it offers low latency, a generous free tier for prototyping, native structured JSON output (`response_mime_type="application/json"`), and strong reasoning over multi-entity financial disclosures. I tested the prompt design on Article 1 first before running extraction across all three recent Indian banking articles (covering IDFC First Bank, HDFC Bank, ICICI Bank, and Axis Bank) and validating the outputs offline into `Article_outputs.json` and `Summary_table.csv`.
+
+2. Prompt Design: What Worked & What Didn't
+-------------------------------------------
+Three prompt techniques worked especially well within the 320-word budget (<500-word limit):
+- Grounding constraint: Explicitly instructing the model not to invent unstated facts or numbers prevented ticker or metric hallucinations across all three articles.
+- Investor-perspective framing: Specifying sentiment "from an equity/investor perspective" stopped the model from misclassifying ICICI Bank's fee hikes and perk cuts as purely bearish just because the language sounded negative to retail consumers.
+- Few-shot JSON example: Including one complete Axis Bank/RBI example stabilized key naming, array structure, and concise 1-2 sentence justifications.
+
+What needed tightening: Natural-language enum hints in the prompt alone were not enough to guarantee strict field values—during review, a `market_impact.direction` value slipped in as `"Neutral"` instead of `"+/-"`. Also, without an explicit subsidiary/partner rule, it is ambiguous whether SPVs (like Platinum Invictus) or co-brand partners (like CSK) belong in `key_entities.companies`.
+
+3. Key Lessons Learned About Gen AI
+-----------------------------------
+1) Prompting and validation must work together: Few-shot prompts set semantic quality, but deterministic Python schema checks (`validate_extraction`) are necessary to guarantee downstream CSV/database pipelines never break on unexpected enum strings.
+2) Financial sentiment is perspective-dependent: The same corporate action (raising fees or moving IT in-house) can be negative for vendors/customers while neutral or positive for bank margins. Defining the target persona ("portfolio manager or equity analyst") is crucial.
+
+4. Scaling & Improvements for 1,000s of Articles
+------------------------------------------------
+To scale this prototype to thousands of daily news articles for an institution like G-Square:
+- Use asynchronous/batch API calls with exponential backoff, rate limiting, and content-hash deduplication so syndicated articles are only processed once.
+- Enforce strict `response_schema` (Pydantic / OpenAPI JSON schema) at the Gemini API level so invalid enums or out-of-range confidence scores are impossible at generation time.
+- Add post-processing entity resolution mapping company names to canonical NSE/BSE tickers and sector taxonomies, plus automated alerting that routes low-confidence extractions (score <= 2) or conflicting sentiment items to human analysts.
+
+5. Code / Script Overview (`Code_or_scripts/extract_financial_intelligence.py`)
+------------------------------------------------------------------------------
+I wrote a modular Python pipeline that verifies prompt length (<500 words), parses `Articles.txt`, calls Gemini at low temperature (`0.1`) for deterministic JSON, validates fields, and aggregates `Summary_table.csv`. Key snippet:
+
+```python
+response = client.models.generate_content(
+    model="gemini-2.5-flash",
+    contents=prompt_template.replace("{ARTICLE_TEXT}", article_text),
+    config=types.GenerateContentConfig(
+        temperature=0.1,                  # Low temperature for consistent extraction
+        response_mime_type="application/json",
+    ),
+)
+parsed = clean_json_response(response.text)
+validate_extraction(parsed)               # Checks keys, 1-5 score, "+/-" enums
+```
+Run `python Code_or_scripts/extract_financial_intelligence.py --test-first` with `GOOGLE_API_KEY` set to test Article 1 live, or `--aggregate-only` to validate JSON and rebuild `Summary_table.csv` offline.

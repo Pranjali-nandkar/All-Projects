@@ -1,0 +1,130 @@
+[
+  {
+    "article_id": "article_1",
+    "article_headline": "RBI MPC Hikes Repo Rate by 50 bps to 6.00%, Retains 'Calibrated Tightening' Stance",
+    "key_entities": {
+      "companies": [],
+      "people": [
+        "Sanjay Malhotra"
+      ],
+      "regulators": [
+        "Reserve Bank of India (RBI)",
+        "Monetary Policy Committee (MPC)"
+      ]
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "justification": "While a larger 50 bps repo rate hike to 6.00% and an upward CPI revision to 5.3% signal hawkish monetary tightening that raises borrowing costs, the RBI simultaneously upgraded FY27 real GDP growth to 7.5% and eased FPI corporate debt access."
+    },
+    "market_impact": [
+      {
+        "sector_or_stock": "Rate-Sensitive Sectors (Housing, Auto, Retail Lending)",
+        "direction": "-",
+        "reason": "Floating-rate retail loans linked to external benchmarks will carry higher EMIs following the 50 bps repo rate hike."
+      },
+      {
+        "sector_or_stock": "Commercial Banks & Fixed Deposits",
+        "direction": "+/-",
+        "reason": "Banks face deposit-rate competition to attract liquidity, though proposed general-purpose bond issuance and Account Aggregator expansion broaden funding and data tools."
+      },
+      {
+        "sector_or_stock": "Corporate Bond Market / FPI Debt Flows",
+        "direction": "+",
+        "reason": "The unified Single Access Route removes the 15% cap and issue-wise limits for FPIs investing in corporate debt."
+      }
+    ],
+    "action_items": [
+      "Reassess portfolio duration and exposure to rate-sensitive housing, auto, and retail-lending segments ahead of higher EBLR-linked EMIs.",
+      "Track bank fixed-deposit rate hikes and corporate bond FPI inflows under the new Single Access Route.",
+      "Monitor incoming CPI inflation prints ahead of the February 3–5, 2027 MPC meeting, as tightening duration remains data-dependent."
+    ],
+    "confidence_score": {
+      "score": 5,
+      "rationale": "Exact policy rates, 5-1 voting split, FY27 inflation/GDP projections, and concrete regulatory measures are explicitly stated with clear causal links."
+    }
+  },
+  {
+    "article_id": "article_2",
+    "article_headline": "HDFC Bank and Axis Bank Accelerate In-House Tech Push, Signaling Headwinds for IT Vendors",
+    "key_entities": {
+      "companies": [
+        "HDFC Bank",
+        "Axis Bank",
+        "IIFL Capital"
+      ],
+      "people": [],
+      "regulators": []
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "justification": "Internal AI and application-building strategies are constructive for major private banks' long-term cost efficiency and IP control, but pose a structural revenue and valuation headwind for Indian IT services exporters reliant on BFSI outsourcing."
+    },
+    "market_impact": [
+      {
+        "sector_or_stock": "Indian IT Services (Tier-1 & Tier-2 Vendors)",
+        "direction": "-",
+        "reason": "Bank insourcing of 60–70% of key applications threatens large core-development BFSI contracts and shifts demand toward lower-margin maintenance."
+      },
+      {
+        "sector_or_stock": "HDFC Bank",
+        "direction": "+",
+        "reason": "Developing 60–70% of core applications in-house strengthens proprietary control and long-term operational autonomy despite upfront CapEx."
+      },
+      {
+        "sector_or_stock": "Axis Bank",
+        "direction": "+",
+        "reason": "Its 'Own the IP, partner for speed' AI strategy targets ~Rs 1,000 crore in estimated savings alongside reaffirmed ~3.8% NIM, 16–18% RoE, and 25% H2 MSME loan growth."
+      }
+    ],
+    "action_items": [
+      "Stress-test FY27–28 BFSI revenue growth and margin assumptions for Indian IT services stocks exposed to core application outsourcing.",
+      "Monitor upfront technology CapEx versus realized cost savings and NIM/RoE delivery at HDFC Bank and Axis Bank.",
+      "Favor IT partners positioned for specialized AI/speed-to-market engagements over legacy application-maintenance vendors."
+    ],
+    "confidence_score": {
+      "score": 4,
+      "rationale": "Corporate targets (60–70% in-house apps, Rs 1,000 crore savings estimate, NIM/RoE guidance) are concrete, though IT sector headwinds reflect forward-looking analyst expectations."
+    }
+  },
+  {
+    "article_id": "article_3",
+    "article_headline": "Government Expected to Defer 0.4% UPI MDR Rollout to April 2027 Amid Fintech Revenue Squeeze",
+    "key_entities": {
+      "companies": [],
+      "people": [],
+      "regulators": [
+        "Government of India (Policy/Regulatory Authorities)"
+      ]
+    },
+    "sentiment": {
+      "label": "Bearish",
+      "justification": "Deferring the 0.4% P2M UPI MDR rollout to April 1, 2027 extends zero-MDR margin compression for payment aggregators that are already awaiting six consecutive quarters of government UPI incentive payouts."
+    },
+    "market_impact": [
+      {
+        "sector_or_stock": "Fintech Payment Aggregators & Acquirers",
+        "direction": "-",
+        "reason": "Delayed MDR monetization and six quarters of unpaid government incentives prolong near-term revenue squeeze despite 24B+ monthly UPI transactions."
+      },
+      {
+        "sector_or_stock": "Large Merchants & High-Ticket P2M Businesses",
+        "direction": "+",
+        "reason": "Extending the zero-MDR regime until April 2027 postpones the 0.4% fee on bank-funded P2M payments above Rs 2,000 (capped at Rs 300)."
+      },
+      {
+        "sector_or_stock": "Capital Markets & Utility/Fuel/Insurance Platforms",
+        "direction": "+/-",
+        "reason": "Proposed differentiated pricing (0.02% for mutual funds/broking; flat Rs 5 for utilities, telecom, fuel, insurance) limits eventual cost disruption once effective."
+      }
+    ],
+    "action_items": [
+      "Revise near-term take-rate and EBITDA estimates downward for UPI-heavy payment aggregators through Q4 FY27.",
+      "Track government disbursement announcements for the six-quarter backlog of UPI incentive payments.",
+      "Evaluate payment processors' merchant mix between high-ticket P2M (>Rs 2,000) and permanently exempt small merchants (<=Rs 1 lakh/month)."
+    ],
+    "confidence_score": {
+      "score": 4,
+      "rationale": "Fee thresholds, caps, transaction volumes (24B+/month), and incentive backlog are specific, though the April 1, 2027 deferral is reported as expected rather than formally notified."
+    }
+  }
+]

@@ -1,0 +1,34 @@
+.orders-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.order-box {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.order-box h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.order-box p {
+  margin: 4px 0;
+}
+
+.order-items {
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+.order-total {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #000;
+}
