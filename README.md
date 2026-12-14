@@ -35,10 +35,14 @@ Welcome to **All-Projects** — a centralized, recruiter-friendly portfolio orga
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 
@@ -58,7 +62,9 @@ All-Projects/
 ├── Full-Stack/
 │   ├── Food-delivery/
 │   ├── food-delivery-mern/
-│   └── login/
+│   ├── login/
+│   ├── appforevents/
+│   └── internship/
 ├── PowerBI/
 │   └── Amazon-products-Sales-Analysis_powerbi-Dashboard/
 ├── Tableau/
@@ -96,6 +102,8 @@ All-Projects/
 | **[Food Delivery App (MySQL)](Full-Stack/Food-delivery/README.md)** | Full-stack food ordering platform with relational MySQL schema (`foodapp.sql`), JWT authentication, cart context, and restaurant/order management APIs. | React 19, Node.js, Express 5, MySQL, JWT, Axios | [GitHub](https://github.com/Pranjali-nandkar/Food-delivery) |
 | **[Food Delivery App (MERN)](Full-Stack/food-delivery-mern/README.md)** | Document-oriented MERN stack food delivery application with Mongoose models, JWT auth, protected routes, and seed scripts. | MongoDB, Express 5, React 19, Node.js, JWT, Axios | [GitHub](https://github.com/Pranjali-nandkar/food-delivery-mern) |
 | **[Login & Authentication System](Full-Stack/login/README.md)** | Authentication and account-recovery app with password validation, bcrypt hashing, Nodemailer password reset emails, and Passport Google OAuth setup. | TypeScript, Node.js, Express, MongoDB, Nodemailer, Passport | [GitHub](https://github.com/Pranjali-nandkar/login) |
+| **[Events & RSVP App (`appforevents`)](Full-Stack/appforevents/README.md)** | Event listing, creation, RSVP submission, and dashboard summary app backed by Supabase. | Next.js 15, React 19, Tailwind CSS, Supabase | [Folder](Full-Stack/appforevents) |
+| **[InternNinja (`internship`)](Full-Stack/internship/README.md)** | Multi-role internship portal with Student, Company, and Admin registration/approval views. | React 19, Vite, React Router DOM, Tailwind CSS | [Folder](Full-Stack/internship) |
 
 ---
 
